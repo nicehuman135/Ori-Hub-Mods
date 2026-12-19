@@ -4,6 +4,10 @@ The official mod catalog for the Windows version of *Ori and the Blind Forest: D
 
 **The Ori Hub mod manager will be available soon. Follow the [Ori Hub Discord](https://discord.gg/p495Qgd63) for news and release updates.**
 
+## Before downloading
+
+**These packages require installation through the Ori Hub mod manager.** The ZIP files can be downloaded now, but simply copying their DLLs into `BepInEx/plugins` will not work. The installer records the files the mod checks at launch. Once the public manager is available, install the combined package with **Install official ZIP**. The manager does not need to stay open after installation.
+
 ## Downloads
 
 | Package | Download |
