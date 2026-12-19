@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "mods": [
+    {
+      "id": "ori-debug-tools",
+      "name": "Ori Debug Tools | Ori Hub",
+      "version": "0.2.1",
+      "description": "Ori Debug Tools 0.2.1, bundled with Ori Hub Core 0.1.4.",
+      "filename": "Ori-Official.zip",
+      "kind": "github-official",
+      "repository": "nicehuman135/Ori-Hub-Mods",
+      "path": "mods/ori-debug-tools/0.2.1-core-0.1.4/Ori-Official.zip",
+      "sha256": "9dbdb7e7ed260235396811047fc6eb8b65db489315f6af71188757585d301730"
+    }
+  ],
+  "core": {
+    "version": "0.1.4",
+    "sha256": "623157e651dad267e5413acc714abcdb44d4445cb796a327f19850e50a9a571c"
+  }
+}
